@@ -42,6 +42,6 @@ Run `npm run build`, then upload the generated `dist` folder to a static hosting
 
 ## Notes
 
-- The hero and student-life art are original CSS compositions stored in the project stylesheet; there are no remote stock images or image dependencies.
-- Google Fonts are referenced for editorial typography. If the hosted page cannot reach Google Fonts, the design falls back to local system serif and sans-serif fonts.
+- The header logo and Qur’an hero image are local assets in `public/assets`.
+- DM Sans and Manrope are requested from Google Fonts for typography. If those fonts are unavailable, the site falls back to Arial and system sans-serif fonts.
 - No API keys, paid service integrations, live forms, payment processing, student portal or admin CMS are included.
